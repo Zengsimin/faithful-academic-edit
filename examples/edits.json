@@ -1,0 +1,8 @@
+{
+  "case_id": "example",
+  "edits": [
+    {"segment":"p0001","before":"estimates indicates","after":"estimates indicate","type":"grammar","reason":"A plural subject takes the plural verb form."},
+    {"segment":"p0001","before":"may lower","after":"lowers","type":"clarity","reason":"Example of a proposal that removes the original modal hedge."},
+    {"segment":"p0002","before":"evaluation data set","after":"evaluation dataset","type":"terminology","reason":"The example glossary marks these phrases as equivalent for this dataset."}
+  ]
+}
